@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Single Page App</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="slider.css">
+</head>
+
+<body>
+  <header>
+
+    <a class="appsIcon" onclick="toggleAppsDrawer()"><i class="fa-solid fa-ellipsis-vertical"></i></i></i></a>
+    <img class="person" src="img/profile.jpg" alt="Profile"  >
+    <span>Hi Guy</span>
+    <div onclick="toggleNotifications()" style="position: relative;">
+      <i class="fas fa-bell"></i>
+      <span id="notification-count">2</span>
+    </div>
+    <div class="search-box">
+      <input id="txtSearch" type="text" placeholder="Search..." onfocus="expandSearch(this)"
+        onblur="shrinkSearch(this)">
+    </div>
+    <img src="img/logo.png" alt="Company Logo" height="40">
+  </header>
+  <main>
+    <section class="attendance">
+
+      <p id="attendance-info">Checked in from home at 08:30</p>
+      <p>
+        <button onclick="checkIn('home')">Check-in <i class="fa-solid fa-house"></i></button>
+        <button onclick="checkIn('office')">Check-in <i class="fa-solid fa-building"></i></button>
+      </p>
+      <p>
+        <button onclick="checkOut()">Check-out <i class="fa-solid fa-person-running"></i></button>
+      </p>
+
+
+    </section>
+    <section>
+      <div class="app-gallery" id="app-gallery"></div>
+    </section>
+
+  </main>
+  </div>
+  </main>
+  <footer>
+    <div class="carousel" id="image-carousel">
+
+    </div>
+  </footer>
+
+  <div class="notification-panel" id="notifications">
+    <button onclick="toggleNotifications()">Close</button>
+    <div id="notification-list"></div>
+  </div>
+
+  <div class="apps-drawer" id="apps-drawer">
+    <button onclick="toggleAppsDrawer()">Close</button>
+    <div id="category-list"></div>
+    <div id="category-apps"></div>
+  </div>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+  <script src="slider.js">  </script>
+  <script src="script.js">  </script>
+</body>
+
+</html>
